@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=New+Amsterdam&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Ephesis&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="index">
+        <div class="foot-meta">
+          <span>Sofie Andreassen Rosenbæk</span>
+          <span>2026</span>
+        </div>
+        <nav class="indexheader">
+          <ul>
+            <li><a href="index.html">Hjem</a></li>
+            <li><a href="side3.html">Portfolio</a></li>
+            <li><a href="side2.html">Om mig</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <div class="grid1">
+          <section class="billede01">
+            <div class="knapper">
+              <a href="side4.html">Se mine projekter her</a>
+              <a href="side2.html">Læs om mig</a>
+            </div>
+            <img class="billede1" src="img/anhold_result_result.webp" alt="billede1" />
+            <p class="p1">
+              Denne portfolio samler mine vigtigste projekter fra første semester og giver et indblik i min kreative udvikling. Her præsenterer jeg både proces, idéudvikling og færdige resultater, og viser hvordan jeg har arbejdet med designmetoder,
+              visuel kommunikation og praktiske værktøjer. Målet er at illustrere min tilgang til opgaverne og den faglige progression, jeg har opbygget gennem semestret.
+            </p>
+          </section>
+          <section class="billede02">
+            <img class="billede2" src="img/hero_result.webp" alt="billede2" />
+          </section>
+          <section class="lodrettitel">
+            <h1>PORTFOLIO</h1>
+          </section>
+        </div>
+
+        <section class="karrusel">
+          <button class="arrow left" onclick="prevSlide()">&lt;</button>
+
+          <div class="temaer">
+            <h2 id="slideTitle">Projekt 1</h2>
+
+            <a id="slideLink" href="projekt1.html">
+              <img id="slideImage" src="" />
+            </a>
+
+            <div id="dots"></div>
+          </div>
+
+          <button class="arrow right" onclick="nextSlide()">&gt;</button>
+        </section>
+      </main>
+      <script src="java/java.js"></script>
+    </div>
+  </body>
+
+  <footer>
+    <section class="footer">
+      <div class="medier">
+        <a href="https://www.facebook.com/profile.php?id=100005150971720">
+          <img src="img/facebook.png" alt="" />
+        </a>
+        <a href="https://www.instagram.com/sofierosenbaek/">
+          <img src="img/insta.png" alt="" />
+        </a>
+        <a href="https://dk.linkedin.com/in/sofie-andreassen-rosenbæk-60156533a">
+          <img src="img/linkedin.png" alt="" />
+        </a>
+      </div>
+      <div>
+        <p class="mail">Mail: soro1000@stud.ek.dk</p>
+      </div>
+    </section>
+  </footer>
+</html>

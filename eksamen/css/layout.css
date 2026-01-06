@@ -1,0 +1,11 @@
+@media (min-width: 800px) {
+  .grid1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .grid3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 2em;
+  }
+}
